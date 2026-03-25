@@ -1,6 +1,6 @@
 FoodDash is a modern, high-performance food delivery platform designed to connect users with their favorite local restaurants. It features a seamless user experience from browsing menus to secure checkout.
 
-✨ Key Features
+Key Features
 User Authentication: Secure Sign-up and Login using JWT (JSON Web Tokens) or Firebase.
 
 Dynamic Menu: Browse restaurants by category, rating, or price range.
@@ -13,15 +13,14 @@ Secure Payments: Integrated with Stripe / Razorpay for safe transactions.
 
 Order Tracking: Users can view their order status and history.
 
-Admin Dashboard: Dedicated panel for restaurant owners to manage menus and orders.
 
 Responsive UI: Fully optimized for Mobile, Tablet, and Desktop views.
 
-🛠️ Tech Stack
+Tech Stack
 Frontend
-Framework: React.js / Next.js
+Framework: React.js 
 
-Styling: Tailwind CSS / Material UI
+Styling: Bootstrap css
 
 State Management: Redux Toolkit / Context API
 
@@ -32,7 +31,7 @@ Framework: Express.js
 
 Database: MongoDB with Mongoose
 
-Auth: Passport.js / JWT
+Auth: JWT
 
 Deployment & Tools
 Hosting: Vercel (Frontend), Render (Backend)
